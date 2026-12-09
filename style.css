@@ -1,0 +1,15 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+h1, h2, h3 { color: #2c3e50; }
+a { color: #3498db; }
+header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid #ddd; padding-bottom: 12px; margin-bottom: 24px; }
+header .brand { font-weight: 700; color: #2c3e50; text-decoration: none; font-size: 1.1em; }
+nav a { margin-left: 16px; }
+.lang { margin-bottom: 24px; }
+hr { margin: 48px 0; border: none; border-top: 1px solid #ddd; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+th { background: #f5f7fa; }
+dl.company { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+dl.company dt { font-weight: 600; }
+dl.company dd { margin: 0; }
+footer { border-top: 1px solid #ddd; margin-top: 48px; padding-top: 12px; font-size: 0.9em; color: #777; }
