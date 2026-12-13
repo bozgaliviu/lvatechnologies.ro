@@ -13,3 +13,5 @@ dl.company { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16p
 dl.company dt { font-weight: 600; }
 dl.company dd { margin: 0; }
 footer { border-top: 1px solid #ddd; margin-top: 48px; padding-top: 12px; font-size: 0.9em; color: #777; }
+a.button { display: inline-block; background: #2e7d32; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 8px; }
+a.button:hover { background: #1b5e20; }
